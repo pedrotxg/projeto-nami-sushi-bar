@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#981212">
+  <link rel="icon" type="image/png" href="logo.png">
+  <title>Makimono · NAMI Sushi Bar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Outfit:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 5.5h17M3.5 12h17M3.5 18.5h17"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 3.5h3l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.2a1.6 1.6 0 0 0 1.5-1.1L20 8.5H6"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M17.5 2v5M15 4.5h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 3.5v17a.8.8 0 0 1-1.2.7L3.8 12.7a.8.8 0 0 1 0-1.4l14-8.5a.8.8 0 0 1 1.2.7Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M12 2.5 1.5 12.5H5V21h5.5v-5.5h3V21H19v-8.5h3.5L12 2.5Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21Zm0 4.2a3.6 3.6 0 1 1 0 7.2 3.6 3.6 0 0 1 0-7.2Zm0 14.1a8.4 8.4 0 0 1-6.3-2.9c.1-2.1 4.2-3.2 6.3-3.2s6.2 1.1 6.3 3.2a8.4 8.4 0 0 1-6.3 2.9Z"/></symbol>
+  </defs>
+</svg>
+  <div class="app">
+    <header class="hero">
+      <div class="topbar">
+        <a class="topbar__btn" href="#menu" aria-label="Abrir menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></a>
+        <div class="brand"><span class="brand__name">NAMI</span><span class="brand__tag">SUSHI BAR</span></div>
+        <a class="topbar__btn" href="carrinho.html" aria-label="Carrinho"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></a>
+      <p class="hero__title">Com a melhor qualidade e<br>ingredientes selecionados.</p>
+      <form class="search" role="search" action="#" onsubmit="return false">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="sr-only" for="busca">Pesquisar</label>
+        <input class="search__input" id="busca" type="search" placeholder="Pesquisar" autocomplete="off">
+      </form>
+    </header>
+
+    <main class="app__main">
+      <section class="detail" aria-labelledby="det-h">
+        <h2 class="detail__heading" id="det-h">Descrição Ingredientes</h2>
+        <img class="detail__photo" src="src/img/makimono-detalhe.jpg" alt="Makimono de atum picante com abacate sobre arroz" width="900" height="502">
+        <div class="detail__info">
+          <h3 class="detail__name">Makimono</h3>
+          <p>Atum Picante, Abacate, Pepino, Arroz Japonês e Maionese Picante.</p>
+          <p>3 uni.</p>
+          <p class="detail__price">R$35,00</p>
+        </div>
+        <button class="btn" type="button"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg> Adicionar ao carrinho</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <a class="bottom-nav__link" href="javascript:history.back()" aria-label="Voltar"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></a>
+      <a class="bottom-nav__link" href="index.html" aria-label="Início"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></a>
+      <a class="bottom-nav__link" href="perfil.html" aria-label="Perfil"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+    </nav>
+
+    <aside class="menu" id="menu" aria-label="Menu">
+      <div class="menu__header">
+        <div class="brand"><span class="brand__name">NAMI</span><span class="brand__tag">SUSHI BAR</span></div>
+        <a class="menu__close" href="#" aria-label="Fechar menu"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></a>
+      </div>
+      <ul class="menu__list">
+        <li class="menu__item"><a class="menu__link" href="index.html">Comidas</a></li>
+        <li class="menu__item"><a class="menu__link" href="combos.html">Combos</a></li>
+        <li class="menu__item"><a class="menu__link" href="bebidas.html">Bebidas</a></li>
+        <li class="menu__item"><a class="menu__link" href="molhos.html">Molhos</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="src/js/app.js" defer></script>
+</body>
+</html>
