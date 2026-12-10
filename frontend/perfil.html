@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#981212">
+  <link rel="icon" type="image/png" href="src/img/logo.png">
+  <title>Perfil · NAMI Sushi Bar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Outfit:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style/style.css">
+</head>
+<body class="light-only">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 5.5h17M3.5 12h17M3.5 18.5h17"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 3.5h3l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.2a1.6 1.6 0 0 0 1.5-1.1L20 8.5H6"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M17.5 2v5M15 4.5h5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 3.5v17a.8.8 0 0 1-1.2.7L3.8 12.7a.8.8 0 0 1 0-1.4l14-8.5a.8.8 0 0 1 1.2.7Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M12 2.5 1.5 12.5H5V21h5.5v-5.5h3V21H19v-8.5h3.5L12 2.5Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21Zm0 4.2a3.6 3.6 0 1 1 0 7.2 3.6 3.6 0 0 1 0-7.2Zm0 14.1a8.4 8.4 0 0 1-6.3-2.9c.1-2.1 4.2-3.2 6.3-3.2s6.2 1.1 6.3 3.2a8.4 8.4 0 0 1-6.3 2.9Z"/></symbol>
+  </defs>
+</svg>
+
+  <div class="app">
+    <header class="hero">
+      <div class="topbar">
+        <a class="topbar__btn" href="#menu" aria-label="Abrir menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></a>
+        <div class="brand"><span class="brand__name">NAMI</span><span class="brand__tag">SUSHI BAR</span></div>
+        <a class="topbar__btn" href="carrinho.html" aria-label="Carrinho"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></a>
+      </div>
+      <p class="hero__title">Meu Perfil e<br>Endereço de Entrega</p>
+    </header>
+
+    <main class="app__main">
+      <section class="profile" aria-label="Dados do cliente">
+
+        <div class="profile__avatar-box">
+          <label class="profile__avatar" for="foto-cliente" title="Escolher foto">
+            <img id="foto-preview" src="" alt="Foto do cliente" hidden>
+            <svg id="foto-placeholder" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg>
+          </label>
+          <input id="foto-cliente" type="file" accept="image/*" hidden>
+          <label class="profile__photo-btn" for="foto-cliente">Alterar foto</label>
+        </div>
+
+        <form class="profile__form" id="profile-form">
+          <div class="field">
+            <label for="cli-nome">Nome completo</label>
+            <input id="cli-nome" type="text" placeholder="Digite seu nome" required>
+          </div>
+
+          <div class="field">
+            <label for="cli-telefone">WhatsApp / Telefone</label>
+            <input id="cli-telefone" type="tel" placeholder="(00) 00000-0000" required>
+          </div>
+
+          <div class="field">
+            <label for="cli-endereco">Endereço (Rua e Número)</label>
+            <input id="cli-endereco" type="text" placeholder="Ex: Rua das Flores, 120" required>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="cli-bairro">Bairro</label>
+              <input id="cli-bairro" type="text" placeholder="Seu bairro" required>
+            </div>
+            <div class="field">
+              <label for="cli-comp">Complemento</label>
+              <input id="cli-comp" type="text" placeholder="Apto / Bloco">
+            </div>
+          </div>
+
+          <button class="btn" type="submit">Salvar Dados</button>
+          <p class="profile__status" id="profile-status" hidden>Dados salvos com sucesso!</p>
+        </form>
+
+        <div class="faq">
+          <h2 class="faq__title">Dúvidas Frequentes</h2>
+
+          <details class="faq__item">
+            <summary>Qual o tempo médio de entrega?</summary>
+            <p>Nossos pedidos são preparados na hora e levam entre 35 e 50 minutos.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Quais são as formas de pagamento?</summary>
+            <p>Aceitamos Pix, cartões de crédito/débito e dinheiro na entrega.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Os hashis e molhos acompanham o pedido?</summary>
+            <p>Sim! Enviamos shoyu e hashis gratuitamente. Molhos extras podem ser adicionados na aba Molhos.</p>
+          </details>
+
+          <form class="faq__ask" id="faq-form">
+            <label for="cli-duvida">Tem outra dúvida? Escreva aqui:</label>
+            <textarea id="cli-duvida" rows="2" placeholder="Digite sua pergunta para o NAMI Sushi Bar..." required></textarea>
+            <button class="faq__send" type="submit">Enviar Dúvida</button>
+          </form>
+        </div>
+
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <a class="bottom-nav__link" href="javascript:history.back()" aria-label="Voltar"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></a>
+      <a class="bottom-nav__link" href="index.html" aria-label="Início"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></a>
+      <a class="bottom-nav__link" href="perfil.html" aria-current="page" aria-label="Perfil"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+    </nav>
+
+    <aside class="menu" id="menu" aria-label="Menu">
+      <div class="menu__header">
+        <div class="brand"><span class="brand__name">NAMI</span><span class="brand__tag">SUSHI BAR</span></div>
+        <a class="menu__close" href="#" aria-label="Fechar menu"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></a>
+      </div>
+      <ul class="menu__list">
+        <li class="menu__item"><a class="menu__link" href="index.html">Comidas</a></li>
+        <li class="menu__item"><a class="menu__link" href="combos.html">Combos</a></li>
+        <li class="menu__item"><a class="menu__link" href="bebidas.html">Bebidas</a></li>
+        <li class="menu__item"><a class="menu__link" href="molhos.html">Molhos</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="src/js/app.js" defer></script>
+</body>
+</html>

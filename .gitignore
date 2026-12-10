@@ -1,2 +1,7 @@
 *.env
 *.venv
+.vscode/
+desktop.ini
+__pycache__/
+*.py[cod]
+db.sqlite3
